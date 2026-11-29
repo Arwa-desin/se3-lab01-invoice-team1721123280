@@ -66,6 +66,9 @@
 ### سيناريو محاولة انتقال ممنوعة (توضيح عمل State Pattern)
 ![Invalid State Transition](./screenshots/run_invalid_state.png)
 
+### اختبار نمط Decorator (Logging و Caching)
+![Logging and Caching Test](./screenshots/logging_caching-test.png)
+
 ---
 
 ## 5. بيانات المجموعة
