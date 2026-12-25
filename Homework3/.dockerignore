@@ -1,0 +1,11 @@
+target/
+.git/
+.github/
+.idea/
+.vscode/
+*.iml
+*.log
+screenshots/
+README.md
+DOCKER_GUIDE_AR.md
+scripts/
